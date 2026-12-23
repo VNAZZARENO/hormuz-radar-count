@@ -1,0 +1,62 @@
+<h1>How many ships really cross the Strait of Hormuz</h1>
+<p class="lead">{{lead}}</p>
+<div class="top">
+<div>
+<div class="read"><span id="when"></span><span><b id="n"></b>large ships under way</span><span><b id="rest"></b>at rest</span><span><b id="aisn"></b>crossings by AIS that day</span></div>
+<canvas id="panel" role="img" aria-label="Radar image of the Strait of Hormuz on the chosen day. Large ships under way are ringed in blue."></canvas>
+<div class="bar"><button id="play" type="button">Play</button><input id="day" type="range" min="0" max="1" value="0" aria-label="Day of the radar image"><button id="gob" type="button">Before the war</button><button id="goa" type="button">Since the war</button></div>
+</div>
+<dl class="facts">
+<div><dt>{{f1}}</dt><dd>{{f1t}}</dd></div>
+<div><dt>{{f2}}</dt><dd>{{f2t}}</dd></div>
+<div><dt>{{f3}}</dt><dd>{{f3t}}</dd></div>
+<div><dt>{{f4}}</dt><dd>{{f4t}}</dd></div>
+</dl>
+</div>
+
+<section>
+<h2>Ships a day, by radar and by their own signals</h2>
+<div class="key"><span><i style="background:#4ea1ff"></i>Radar, with its 90% range</span><span><i style="background:#e9742b"></i>AIS, IMF PortWatch</span></div>
+<div class="bar" style="margin-top:0"><button type="button" data-z="0" aria-pressed="true">Since 2024</button><button type="button" data-z="1" aria-pressed="false">Since the war</button></div>
+<canvas id="flow" role="img" aria-label="Monthly ships a day through Hormuz, radar and AIS"></canvas>
+<p style="margin-top:14px">{{flowt}}</p>
+</section>
+
+<section>
+<h2>The traffic moved towards Iran</h2>
+<p>{{movet}}</p>
+<div class="two" style="margin-top:24px">
+<figure><canvas id="tb" role="img" aria-label="Positions of large moving ships before the war"></canvas><figcaption><b>{{nb}} ships in {{np}} images</b>, {{bspan}}</figcaption></figure>
+<figure><canvas id="ta" role="img" aria-label="Positions of large moving ships since March 2026"></canvas><figcaption><b>{{na}} ships in {{np}} images</b>, March to December 2026</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>Outside the strait, the anchorages of Fujairah and Khor Fakkan</h2>
+<p>{{fujt}}</p>
+<canvas id="fuj" role="img" aria-label="Large ships at anchor off Fujairah and Khor Fakkan, one dot per radar image"></canvas>
+</section>
+
+<section class="proof">
+<div>{{proof}}</div>
+<div><h2>The same ships seen by eye</h2>
+<p>{{prooft}}</p></div>
+</section>
+
+<section class="text">
+<div><h2>The question</h2>{{question}}</div>
+<div><h2>The method</h2>{{method}}</div>
+</section>
+
+<section>
+<h2>The result against rules set in advance</h2>
+<div class="tw"><table class="cards"><thead><tr><th>Test</th><th>Required</th><th>Obtained</th><th>Outcome</th></tr></thead><tbody>{{rows}}</tbody></table></div>
+<p>{{after}}</p>
+<h2 style="margin-top:56px">How far the answer moves with each choice</h2>
+<div class="tw"><table><thead><tr><th>Variant</th><th>Radar over AIS since March 2026</th><th>Same ratio before the war</th></tr></thead><tbody>{{variants}}</tbody></table></div>
+</section>
+
+<section class="text">
+<div><h2>The verdict</h2><p class="v">{{verdict}}</p>{{use}}</div>
+<div><h2>Limits and sources</h2><ul>{{limits}}</ul><p>{{sources}}</p></div>
+</section>

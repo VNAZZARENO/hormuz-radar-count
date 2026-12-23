@@ -1,0 +1,15 @@
+numpy
+scipy
+pandas
+requests
+rasterio
+pyproj
+shapely
+numba
+pillow
+yfinance
+playwright
+fonttools
+brotli
+pytest
+pyarrow
